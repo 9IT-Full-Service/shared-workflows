@@ -106,7 +106,7 @@ jobs:
 
       - name: Set up QEMU
         if: inputs.needs_qemu
-        uses: docker/setup-qemu-action@v3
+        uses: docker/setup-qemu-action@v4
 
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v3
